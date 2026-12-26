@@ -14,7 +14,7 @@ Get the newest version from the **[download page](https://github.com/myasamoah1/
 | File | For |
 |---|---|
 | `BeamSetup.exe` | Laptop with Windows 10 or 11, 64-bit |
-| `Beam.apk` | Android 8 or later (**beta**: tested on emulated phones, not yet on many real ones) |
+| `Beam.apk` | Android 8 or later (**beta**: tested on emulated phones, not yet on real ones) |
 | `Beam.ipa` | iPhone with iOS 16 or later |
 
 ## What it does
