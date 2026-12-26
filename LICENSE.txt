@@ -1,0 +1,16 @@
+Beam
+Copyright (c) 2026 myasamoah1. All rights reserved.
+
+You may download, install and use Beam free of charge, for yourself, at school or at work.
+
+Without written permission from the copyright holder you may not
+- sell Beam or charge others for it,
+- publish it, or a changed version of it, as your own or under another name,
+- take it apart to copy its code into other software, except where the law allows this.
+
+To share Beam, please send people the link to its download page.
+
+The open-source parts listed in THIRD-PARTY.md keep their own licences. Nothing here limits your rights under those.
+
+Beam is provided as it is, without warranty of any kind. As far as the law allows, the copyright holder is not liable for any loss or damage
+that comes from using it. Keep a copy of files that matter to you.
